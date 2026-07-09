@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Navigation & Student Onboarding Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+
+            <h1>Zetech University</h1>
+
+            <p>Interactive Multimedia Campus Navigation & Student Onboarding Portal</p>
+
+        </div>
+
+    </header>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <nav>
+
+        <a href="index.html" class="active">Home</a>
+
+        <a href="navigation.html">Navigation</a>
+
+        <a href="gallery.html">Gallery</a>
+
+        <a href="tour.html">Virtual Tour</a>
+
+        <a href="support.html">Support</a>
+
+        <a href="about.html">About</a>
+
+    </nav>
+
+    <!-- ================= TOP BAR ================= -->
+
+    <section class="top-bar">
+
+        <div id="clock"></div>
+
+        <button id="themeButton" onclick="toggleTheme()">
+
+            🌙 Dark Mode
+
+        </button>
+
+    </section>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <img src="images/campus.jpg" alt="Zetech University Campus">
+
+        <div class="hero-text">
+
+            <h2>Welcome to Zetech University – Ruiru Campus</h2>
+
+            <p>
+
+                This Interactive Multimedia Web Portal assists new students in
+                exploring the campus, locating facilities, accessing orientation
+                materials, and learning about university services through
+                multimedia technologies.
+
+            </p>
+
+            <button onclick="startTour()">
+
+                Start Campus Tour
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="section">
+
+        <h2>About the Portal</h2>
+
+        <p>
+
+            The Campus Navigation and Student Onboarding Portal was developed
+            to improve the experience of first-year students joining
+            Zetech University.
+
+            The portal combines multimedia elements such as images,
+            audio, video, animations and interactive components
+            to provide an engaging learning experience.
+
+        </p>
+
+    </section>
+
+    <!-- ================= SEARCH ================= -->
+
+    <section class="section">
+
+        <h2>Search Campus Facilities</h2>
+
+        <input
+            type="text"
+            id="searchBox"
+            placeholder="Search Library, ICT Lab, Cafeteria..."
+            onkeyup="searchCards()">
+
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+
+    <section class="section">
+
+        <h2>Campus Facilities</h2>
+
+        <div class="cards">
+
+            <div class="card searchable">
+
+                <h3>📚 Library</h3>
+
+                <p>
+
+                    Access books, journals,
+                    research materials,
+                    discussion rooms and Wi-Fi.
+
+                </p>
+
+            </div>
+
+            <div class="card searchable">
+
+                <h3>💻 ICT Laboratory</h3>
+
+                <p>
+
+                    Computer programming,
+                    networking,
+                    cybersecurity and practical sessions.
+
+                </p>
+
+            </div>
+
+            <div class="card searchable">
+
+                <h3>🏢 Administration</h3>
+
+                <p>
+
+                    Admissions,
+                    Finance,
+                    Registrar,
+                    Student Affairs.
+
+                </p>
+
+            </div>
+
+            <div class="card searchable">
+
+                <h3>🍽 Cafeteria</h3>
+
+                <p>
+
+                    Affordable meals,
+                    refreshments
+                    and snacks.
+
+                </p>
+
+            </div>
+
+            <div class="card searchable">
+
+                <h3>⚽ Sports Ground</h3>
+
+                <p>
+
+                    Football,
+                    Basketball,
+                    Volleyball
+                    and recreational activities.
+
+                </p>
+
+            </div>
+
+            <div class="card searchable">
+
+                <h3>🚗 Parking Area</h3>
+
+                <p>
+
+                    Secure parking
+                    for students,
+                    staff and visitors.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MULTIMEDIA ================= -->
+
+    <section class="section multimedia">
+
+        <h2>Orientation Video</h2>
+
+        <video controls>
+
+            <source src="video/walkthrough.mp4" type="video/mp4">
+
+            Your browser does not support HTML5 video.
+
+        </video>
+
+        <br><br>
+
+        <h2>Welcome Audio</h2>
+
+        <audio controls>
+
+            <source src="audio/welcome.mp3" type="audio/mpeg">
+
+            Your browser does not support HTML5 audio.
+
+        </audio>
+
+    </section>
+
+    <!-- ================= STATISTICS ================= -->
+
+    <section class="statistics">
+
+        <div>
+
+            <h2>10,000+</h2>
+
+            <p>Students</p>
+
+        </div>
+
+        <div>
+
+            <h2>20+</h2>
+
+            <p>Computer Labs</p>
+
+        </div>
+
+        <div>
+
+            <h2>5</h2>
+
+            <p>Academic Schools</p>
+
+        </div>
+
+        <div>
+
+            <h2>150+</h2>
+
+            <p>Lecturers</p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            BSD 224 Multimedia Systems & Applications Project
+
+        </p>
+
+        <p>
+
+            Development of an Interactive Multimedia Web Portal for Campus Navigation and Student Onboarding
+
+        </p>
+
+        <p>
+
+            Zetech University – Ruiru Campus
+
+        </p>
+
+        <p>
+
+            © 2026 All Rights Reserved
+
+        </p>
+
+    </footer>
+
+    <!-- Back To Top -->
+
+    <button id="topButton" onclick="topFunction()">
+
+        ↑
+
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

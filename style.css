@@ -1,0 +1,473 @@
+/* ==========================================================
+   BSD 224 MULTIMEDIA SYSTEMS & APPLICATIONS
+   Project:
+   Development of an Interactive Multimedia Web Portal
+   for Campus Navigation and Student Onboarding
+==========================================================*/
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.7;
+
+}
+
+/* HEADER */
+
+header{
+
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:30px;
+
+}
+
+header h1{
+
+    font-size:40px;
+    margin-bottom:10px;
+
+}
+
+header p{
+
+    font-size:18px;
+
+}
+
+/* NAVIGATION */
+
+nav{
+
+    background:#0055A5;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    padding:18px 25px;
+    font-weight:bold;
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    background:#003366;
+
+}
+
+.active{
+
+    background:#001f4d;
+
+}
+
+/* TOP BAR */
+
+.top-bar{
+
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+
+}
+
+#clock{
+
+    font-weight:bold;
+    color:#003366;
+    font-size:18px;
+
+}
+
+/* BUTTON */
+
+button{
+
+    background:#003366;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    cursor:pointer;
+    border-radius:5px;
+    transition:.3s;
+    font-size:16px;
+
+}
+
+button:hover{
+
+    background:#0055A5;
+    transform:scale(1.05);
+
+}
+
+/* HERO */
+
+.hero{
+
+    width:90%;
+    margin:40px auto;
+    text-align:center;
+
+}
+
+.hero img{
+
+    width:100%;
+    border-radius:10px;
+    box-shadow:0px 5px 15px rgba(0,0,0,.2);
+
+}
+
+.hero-text{
+
+    margin-top:30px;
+
+}
+
+.hero h2{
+
+    color:#003366;
+    font-size:34px;
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    width:80%;
+    margin:auto;
+    margin-bottom:25px;
+
+}
+
+/* SECTIONS */
+
+.section{
+
+    width:90%;
+    margin:50px auto;
+
+}
+
+.section h2{
+
+    color:#003366;
+    text-align:center;
+    margin-bottom:20px;
+
+}
+
+.section p{
+
+    text-align:center;
+
+}
+
+/* SEARCH */
+
+#searchBox{
+
+    width:70%;
+    padding:15px;
+    display:block;
+    margin:auto;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:17px;
+
+}
+
+/* CARDS */
+
+.cards{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin-top:30px;
+
+}
+
+.card{
+
+    width:300px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0px 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card h3{
+
+    color:#003366;
+    margin-bottom:15px;
+
+}
+
+/* MULTIMEDIA */
+
+.multimedia{
+
+    text-align:center;
+
+}
+
+video{
+
+    width:90%;
+    max-width:850px;
+    border-radius:10px;
+    box-shadow:0px 5px 15px rgba(0,0,0,.2);
+
+}
+
+audio{
+
+    width:60%;
+    margin-top:20px;
+
+}
+
+/* GALLERY */
+
+.gallery{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    width:90%;
+    margin:auto;
+    margin-bottom:50px;
+
+}
+
+.gallery img{
+
+    width:100%;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0px 5px 10px rgba(0,0,0,.2);
+
+}
+
+.gallery img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* FORM */
+
+form{
+
+    width:80%;
+    margin:auto;
+
+}
+
+input,
+textarea{
+
+    width:100%;
+    padding:15px;
+    margin-top:10px;
+    margin-bottom:20px;
+    border-radius:6px;
+    border:1px solid #bbb;
+    font-size:16px;
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+
+/* STATISTICS */
+
+.statistics{
+
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    background:#003366;
+    color:white;
+    padding:50px;
+
+}
+
+.statistics div{
+
+    margin:20px;
+    text-align:center;
+
+}
+
+.statistics h2{
+
+    font-size:40px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#001f4d;
+    color:white;
+    text-align:center;
+    padding:25px;
+
+}
+
+footer p{
+
+    margin:8px 0;
+
+}
+
+/* TOP BUTTON */
+
+#topButton{
+
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    display:none;
+    border-radius:50%;
+    width:50px;
+    height:50px;
+    font-size:20px;
+
+}
+
+/* DARK MODE */
+
+.dark{
+
+    background:#121212;
+    color:white;
+
+}
+
+.dark header,
+.dark footer,
+.dark nav,
+.dark .statistics{
+
+    background:#000;
+
+}
+
+.dark .card{
+
+    background:#2c2c2c;
+    color:white;
+
+}
+
+.dark .top-bar{
+
+    background:#1f1f1f;
+
+}
+
+.dark #clock{
+
+    color:white;
+
+}
+
+.dark input,
+.dark textarea{
+
+    background:#333;
+    color:white;
+    border:1px solid #555;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+nav{
+
+    flex-direction:column;
+
+}
+
+.hero p{
+
+    width:100%;
+
+}
+
+.cards{
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.statistics{
+
+    flex-direction:column;
+
+}
+
+.top-bar{
+
+    flex-direction:column;
+    gap:15px;
+
+}
+
+#searchBox{
+
+    width:100%;
+
+}
+
+form{
+
+    width:95%;
+
+}
+
+}
